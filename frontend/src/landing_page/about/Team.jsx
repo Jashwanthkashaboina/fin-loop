@@ -36,7 +36,7 @@ function Team() {
 
         <div className="container mt-5">
             <div className="row border-top">
-                <h1 className="text-center mt-5">Meet the Developer</h1>
+                <h1 className="text-center mt-5">Meet the Engineer</h1>
             </div>
 
             <div className="row justify-content-center mt-5">
@@ -55,7 +55,7 @@ function Team() {
                     />
 
                     <h3 className="mt-4 mb-1">Jashwanth Kashaboina</h3>
-                    <p className="text-muted fs-5">Full Stack Developer</p>
+                    <p className="text-muted fs-5">Software Engineer</p>
 
                     <div
                         className="text-muted mt-5 text-start"
@@ -76,7 +76,8 @@ function Team() {
 
                         <p>
                             Outside coding, I contribute to open source, build personal
-                            projects, and continuously learn new technologies.
+                            projects, and actively explore emerging technologies
+                            in AI, particularly RAG systems and AI agents.
                         </p>
                     </div>
 
