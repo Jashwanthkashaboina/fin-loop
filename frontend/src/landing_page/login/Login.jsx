@@ -24,7 +24,7 @@ function Login() {
 
       await fetchUser();   //  update global auth state
       navigate("/");       // stay on landing page
-    } catch (err) {
+    } catch {
       toast.error("Invalid username or password");
     }
   };

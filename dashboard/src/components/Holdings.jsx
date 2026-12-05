@@ -55,7 +55,7 @@ const data = {
                 {allHoldings.map((stock, index) => {
                     // ?? means “use this value unless it is null or undefined”
                     const avgPrice = stock.avgPrice ?? stock.avg ?? 0;
-                    const ltp = avgPrice * (1 + (Math.random() - 0.5) / 10);
+                    const ltp = stock.ltp ?? avgPrice;
                     const currValue = ltp * stock.qty;
                     const pnl = currValue - avgPrice * stock.qty;
                     const netChg = ((ltp - avgPrice) / avgPrice) * 100;

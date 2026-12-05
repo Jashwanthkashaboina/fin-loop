@@ -13,7 +13,7 @@ import NotFound from './landing_page/NotFound'
 import { Toaster } from 'react-hot-toast'
 import Login from './landing_page/login/Login'
 import axios from 'axios';
-import { AuthProvider } from './landing_page/AuthContext';
+import AuthProvider  from './landing_page/AuthProvider';
 axios.defaults.withCredentials = true;
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>

@@ -1,6 +1,5 @@
 // Same as Holdings -- for detail info refer Holdings.jsx
 // import { positions } from "../data/data.jsx";
-import axios from "axios";
 import { useState,useEffect } from "react";
 import api from "../api/axios";
 function Positions() {
